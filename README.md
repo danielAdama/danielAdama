@@ -2,7 +2,7 @@
 
 I'm an Senior AI engineer in Abuja, Nigeria. I build AI products on top of messy, real-world data, usually by joining a team as a forward deployed engineer and staying until the thing runs in production.
 
-**Portfolio:** [daniel-adama.vercel.app](https://daniel-adama.vercel.app) · **LinkedIn:** [danieladama](https://www.linkedin.com/in/danieladama/) · **Email:** adamadaniel321@gmail.com
+**Portfolio:** [danieladama.vercel.app](https://danieladama.vercel.app) · **LinkedIn:** [danieladama](https://www.linkedin.com/in/danieladama/) · **Email:** adamadaniel321@gmail.com
 
 ## Products I've built
 
